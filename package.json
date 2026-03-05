@@ -1,0 +1,27 @@
+{
+  "name": "proj_solidos3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prof-Carlos-Senai/solidos_geometricos_v3.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Prof-Carlos-Senai/solidos_geometricos_v3/issues"
+  },
+  "homepage": "https://github.com/Prof-Carlos-Senai/solidos_geometricos_v3#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
